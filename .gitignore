@@ -1,0 +1,52 @@
+# =========================================
+# Unity
+# =========================================
+
+# Unity'nin otomatik oluşturduğu ve yerel makineye özgü klasörler
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Benim indirdiğim hazır assetlerin ve pluginlerin olduğu klasörler
+/[Aa]ssets/StoreAssets/
+/[Aa]ssets/ThirdParty/
+
+# MemoryCaptures klasörü (2018.2+)
+/[Mm]emoryCaptures/
+
+# Unity'nin oluşturduğu proje dosyaları (IDE dosyaları aşağıda ayrıca belirtilecek)
+*.sln
+*.suo
+*.unityproj
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Rider (JetBrains IDE)
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+
+# Asset Store'dan indirilen paketler (genellikle doğrudan projeye eklenirler)
+Assets/AssetStoreTools*
+
+# Çeşitli işletim sistemi dosyaları
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
